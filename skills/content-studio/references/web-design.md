@@ -118,11 +118,17 @@ Every visual comes from one of these, in this order:
 | Show the product | the real product: screenshots and recordings, framed in code (`stills.md`) |
 | Show a place, object or person | real or licensed photographs, credited |
 | Small symbols in UI and lists | one icon set used throughout (Lucide, Phosphor, Tabler, Heroicons and similar; check the licence), at one stroke weight and size |
-| Section effects, backgrounds, hero motion | a component or animation library: Motion (motion.dev), GSAP with ScrollTrigger, an animated-component set; restyled to the tokens |
+| Section effects, backgrounds, hero motion, the page's moments | a component or animation library, restyled to the tokens. The person's own saved tools come first when they keep a list; otherwise: React Bits (animated components and backgrounds), Motion (motion.dev), GSAP with ScrollTrigger and its official agent skills (`greensock/gsap-skills`), Skiper UI and Vengeance UI (animated shadcn/React blocks), transitions.dev (CSS transitions with a skill), GetLayers (WebGL scenes and animated backgrounds). Check each licence |
 | Diagrams of a real mechanism | a diagram library or a component set's diagram blocks, laid out from data, never drawn freehand |
-| Illustrations with character | generated with one locked style and reference sheet (`generation.md`), or commissioned; then vectorised and cleaned (§6) before it ships |
+| Illustrations with character | commissioned from a designer, or a licensed illustration set; **not an image model** (below) |
 | Animated illustration | Lottie or Rive files from a designer or a library; or the illustration animated in a motion library |
 | A video on the page | `video.md`, made in HyperFrames from its registry blocks |
+
+**An image model is not a source for a site's pictures.** Generated illustrations on a page read as
+hand-drawn and hallucinated beside real product screens and library-made motion, and no locked style
+or reference sheet rescues a set of ten. When a section seems to need a picture, show the product, use
+a photograph, or make the moment with a library above. Use an image model for a site only when the
+person asks for one, and then say on the gallery which pictures are generated.
 
 Name the framework and the source of every visual on the gallery. A visual with no named source does
 not ship.
@@ -138,11 +144,19 @@ sites in the niche and of the large AI brands; if it sits among them (indigo or 
 accent, black with one neon, cream with terracotta), name what makes yours different or start again.
 Run the anti-slop detector on a page in it.
 
-**Logo and app icon.** One idea from the subject, written down, then many concepts: a designer, or an
-image model strong at icons, asked for flat vector concepts with no text (`generation.md`). Pick one,
+**Logo and app icon.** The concepts come from a designer or from an image model, never from the
+agent's own idea of a shape. The prompt is short and does not design the icon:
+
+> A logo for <name>. <One or two plain lines on what the product is and who it is for.> <website address>.
+
+Add colours only once the person has chosen a palette (name them, nothing more), and never a shape, a
+layout, a count of elements or a style the agent made up: a prompt that describes the mark only draws
+the agent's concept again. Ask for many concepts across several runs and models, show the person the
+strongest, and let them pick. Pick one,
 then **redraw it clean as a vector**: trace it (potrace or vtracer) or rebuild it on a grid in a vector
 tool, cut the nodes to the minimum, one stroke weight. Test it at 16, 32, 64 and 180 px in light and
-dark; it must read at 16 px. Code-drawn marks are sketches for direction only and are labelled so.
+dark; it must read at 16 px. A mark the agent drew or rebuilt in code from its own idea is never shown as
+a finished logo; a code-drawn sketch is labelled a sketch, and the redraw is of a concept the person picked.
 
 ## 7. The end check: a template a designer would ship, or an agent's draft?
 

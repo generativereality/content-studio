@@ -64,7 +64,8 @@ FLUX Kontext pro (~920, around 78th) and FLUX 1.1 pro (~870, around 90th) look d
 |---|---|---|
 | Default hosted picture; text that must be right; one design across slides; a consistent cast | **Nano Banana 2.1** | $0.034 at 1K, $0.05 at 2K; 17 to 30 s (once 135 s under load) |
 | Cheapest | Muse Image ($0.01, 17 s); GPT Image 2.5 at medium quality via OpenRouter ($0.011 to $0.016, 15 to 27 s) | |
-| Designed, illustrated look | **Recraft v4** ($0.04, 11 s) | watch hands |
+| Designed, illustrated look for a post, slide or thumbnail | **Recraft v4** ($0.04, 11 s) | watch hands. **Not for a site's or page's illustrations** (`web-design.md` §5) |
+| Logo and icon concepts | Recraft v4 (vector style) and Nano Banana 2.1, several runs each | the short prompt in `web-design.md` §6: name, what it is, the address; no shape, no colours until a palette is chosen |
 | Restoration, faces changed least | Nano Banana Pro ($0.15 at 2K) | |
 | Nothing uploaded | **FLUX 3 Klein locally** (mflux on a Mac with 32 GB+, 2 to 4.5 min an image, 30 GB weights; free under US$5M revenue) | Mac only through MLX; Windows needs an NVIDIA GPU |
 | Most photographic local | Z-Image Turbo | ignores colour constraints |
