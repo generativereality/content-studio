@@ -115,6 +115,13 @@ reader who hasn't heard of it.
 - **Proof, honestly:** social proof works best from people like the reader, and only when true and
   specific (named only with consent). Give first: the piece itself should be useful. Use scarcity and
   authority only when they are real.
+- **Proof is what a stranger values,** not what is true about the maker. It counts when it is other
+  people's result (users, customers, a named outcome), a measurable change the reader can check, a
+  demo or real output they can try, or a credential that bears on the claim. A count of the maker's own
+  projects, products or years ("I run seven products this way") is not proof: it says nothing about the
+  reader's result and invites the question of how those are doing. When there is no real proof yet,
+  offer the person two or three candidates built from their own facts, and *no line*; a page with no
+  proof line beats one with a weak one.
 - **Plan what the reader sees with what they read.** For an article, page, guide or launch, plan the
   picture in the brief (the real screen, a diagram, the chart of the number that matters, a before and
   after) and write around it. One visual per idea it explains, with a caption saying what to notice.
@@ -200,5 +207,6 @@ obvious faults, not as proof the piece is good.
 ## Never
 
 - Invent a number, quote, testimonial, user or result, or present a hypothetical as a real case.
+- Offer the maker's own count of projects or products as proof.
 - Borrow the *comment a keyword and I'll DM you* call to action at scale. Platforms ban automated DMs.
 - Use a revenue screenshot, a "study shows" number without its caveats, or anyone's content as your own.
