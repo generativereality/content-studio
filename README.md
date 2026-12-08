@@ -20,17 +20,19 @@ needs them:
 | `web-design.md` | sites, landing pages and brand identity: design skills to load first, three cited reference pages, taste rules and the tells, type/layout/spacing/colour tokens, text budgets, visuals from real frameworks (never freehand SVG), palette and icon from references and the subject, the designer-or-agent end check |
 | `stills.md` | layout in code, generated backgrounds, carousels, product lead images, collages, thumbnails, restoration |
 | `generation.md` | hosted image and video models (dated), POST-then-poll, prompting, consistency, the invention check |
-| `video.md` | timelines and renderers, cut craft, showing a real product, captions, crops, HDR, encoding |
+| `video.md` | timelines and renderers, cut craft, showing a real product, captions, the 9:16 shorts checklist and safe zones, crops, HDR, encoding |
 | `audio.md` | whether to narrate, voice engines by language, verifying speech, music, mixing and loudness |
 | `real-people.md` | consent, voice cloning, facts before creativity, photo faults, the personal register |
 | `costs-and-licences.md` | budgets and the spend log, local or hosted, disk, licences, Windows |
 | `tools.md` | the tool skills it routes to (HyperFrames, media-use, review-md, browser-automation) and where it overrides them |
 
-Scripts (no dependencies beyond bash, node and Chrome):
+Scripts (no dependencies beyond bash, node, Python and Chrome, plus ffmpeg where noted):
 
 - `scripts/voice-sweep.sh FILE` finds machine-prose tells (a candidate list, not a verdict).
 - `scripts/render-frames.sh OUT W H frame.html…` renders HTML frames to PNG with headless Chrome.
 - `scripts/spend.mjs add|total DIR` keeps a per-piece spend ledger with a budget check.
+- `scripts/safe-zones.py zones|overlay|check` gives the 9:16 safe zones of the short-video apps, writes a
+  transparent overlay of what they cover, and lays frames under it (Python standard library; `check` uses ffmpeg).
 
 ## What it never does
 
