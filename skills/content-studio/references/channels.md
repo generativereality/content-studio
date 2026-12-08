@@ -126,7 +126,7 @@ the project has, not here.
 |---|---|---|
 | Feed image / carousel slide (Instagram, LinkedIn) | 1080 × 1350 (4:5) | the tallest that shows in feed |
 | Square | 1080 × 1080 | |
-| Story / Reel / Short / TikTok | 1080 × 1920 (9:16) | keep text inside the safe band, about 250 px clear top and bottom |
+| Story / Reel / Short / TikTok / LinkedIn vertical | 1080 × 1920 (9:16) | everything that matters inside x 120 to 888, y 288 to 1248, captions in x 120 to 780, y 840 to 1248; every frame sheet checked under the overlay before anyone sees the cut (`video.md` §Shorts checklist, read 2026-12-09) |
 | YouTube thumbnail | 1280 × 720 | readable at phone size |
 | Reddit or link lead image | 1200 × 900 or 1200 × 630 | shown smaller in feed; test at about 400 px wide |
 | Open Graph / social preview | 1200 × 630 | |

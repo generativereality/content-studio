@@ -42,6 +42,7 @@ Check these on the rendered file, by measuring, not by memory of what was meant:
 | One hero per frame | one thing to look at; two panels only if one is clearly the larger |
 | No page chrome | no corner labels, step counters, progress bars, timecodes, a headline block held on screen, text typed out letter by letter, or made-up interface cards |
 | Voice matches | the transcript of the render matches the script (§Encode and verify) |
+| Clear of the apps (9:16) | every frame of the contact sheet, laid under the safe-zone overlay (`scripts/safe-zones.py check`), has no caption, number, badge, face or key word in the red; checked before anyone sees the cut (§Shorts checklist) |
 
 Motion that reads as made by a professional: things arrive by moving, not by fading in; a landing
 slows down, a leaving speeds up; most moves last about a third of a second; nothing grows from
@@ -69,7 +70,7 @@ Decide the world before any scene, because changing it later re-makes every scen
 
 | Kind | What changes | Read |
 |---|---|---|
-| Teaching reel | 20 to 45 s, one method in two to four visible steps, narrated, the method repeated in the caption | §Short educational reel |
+| Teaching reel | 20 to 45 s, one method in two to four visible steps, narrated, the method repeated in the caption | §Short educational reel, §Shorts checklist |
 | Product demo or launch | every product frame is the real product, magnified; 15 to 55 s | §Showing a real product |
 | Ad | many hooks on one body; vary one thing at a time | `copy.md`, `channels.md` |
 | Memory film | the person's own photos as they are, no narrator by default, the telling sets the order; no cast and no generated people | §Cut craft, `real-people.md` |
@@ -190,6 +191,58 @@ transcribed back and compared with the script (§Encode and verify).
 
 **Before the gallery, check it against the person's saved examples** when they keep any (SKILL step 2):
 does the first second do what the reels they saved do? Say which of their saves it borrows the form of.
+
+## Shorts checklist (9:16 for YouTube Shorts, Instagram Reels, TikTok, LinkedIn)
+
+Every app lays its own interface over a vertical video: the caption, account name and music line at the
+bottom, the like, comment, share and profile buttons down the right, and its own bars at the top. What
+sits under them is lost. A short goes to more than one app, so it is made for the band clear on all of
+them. Numbers are at 1080 × 1920, each from the platform's own safe-zone file or page, read 2026-12-09.
+Layouts change: read the sources again when a number is older than about six months, and update
+`scripts/safe-zones.py`, which holds the same table.
+
+| App (source) | Top | Bottom | Left | Right | Right rail |
+|---|---|---|---|---|---|
+| TikTok ([In-Feed safe zone file](https://ads.tiktok.com/help/article/video-ads-specifications), drawn at 720 × 1280, × 1.5) | 240 | 660 | 120 | 120 | 300 px wide from 840 px down |
+| YouTube Shorts ([Universal Video Ad Safe Zones](https://services.google.com/fh/files/helpcenter/ytadsafezones.pdf), vertical overlay) | 288 | 672 | 48 | 192 | the whole right 192 px |
+| Instagram Reels ([Meta ads guide](https://www.facebook.com/business/ads-guide/update/video/instagram-reels): 14%, 35%, 6%) | 269 | 672 | 65 | 65 | not given apart from the 35% and 6% |
+| LinkedIn ([video specs](https://www.linkedin.com/help/linkedin/answer/85306)) | none published | | | | |
+
+Notes on the sources: TikTok's and YouTube's numbers are measured from their own overlay PNGs; both are
+published for ads and are the only measurements either platform gives (YouTube's help for organic Shorts
+only describes the in-app guides, with no numbers). Meta adds that a Reels ad with a disclaimer keeps the
+bottom 40% (768 px) clear ([text overlays and safe zones](https://www.facebook.com/business/help/980593475366490)).
+LinkedIn accepts 9:16 up to 1080 × 1920 and publishes no safe zone, so use the band below.
+
+**The band safe on all of them:** x 120 to 888, y 288 to 1248, less TikTok's rail (x 780 to 888 below
+y 840). Captions go in its lower part, **x 120 to 780, y 840 to 1248**: left of every rail, above every
+bottom band. `assets/safe-zones-9x16.png` is the overlay: a transparent 1080 × 1920 PNG, red
+wherever any app covers the frame, with each app's own edge drawn as a thin line (TikTok cyan, YouTube
+yellow, Instagram magenta). `python3 scripts/safe-zones.py overlay OUT.png` rebuilds it from the table,
+`check DIR frame.png…` lays it over frames to look at, and `zones` prints the numbers.
+
+1. **Inside the band.** Captions, titles, faces, the product's key screen: all inside the band safe on
+   all. Every app covers at least 240 px at the top and 660 px at the bottom, far more than it looks.
+2. **Captions on for every spoken word,** from the first word to the last, word by word or in short
+   phrases, inside the caption band (§Captions). Meta and LinkedIn both recommend captions or subtitles
+   on video ads (sources above). A caption that stays on one line while the speaker has moved on reads
+   as broken. **One caption system per film:** burned-in captions or the app's own auto-captions, never
+   both, and never a burned-in line under a second animated one: two texts saying the same words fight
+   for the eye.
+3. **Nothing that matters in the right rail or the bottom band.** No number, badge, price, step counter,
+   logo or key word there, even for a beat: the rail's buttons and the caption text cover it in every
+   app.
+4. **A series card is said and shown.** The series name and the episode's title are spoken as well as
+   written, the title set large, and held at least as long as a slow reader needs: about 0.35 s a word
+   (most adults read English non-fiction at 175 to 300 words a minute, [Brysbaert 2019](https://doi.org/10.1016/j.jml.2019.104047),
+   read 2026-12-09) plus half a second to find it, and never shorter than the time it takes to say.
+5. **An episode of a numbered series teaches only its own material.** Episode 3 uses episode 3's points
+   and examples and assumes only what episodes 1 and 2 taught. Material from a later episode spoils it;
+   anything not yet taught makes this one unwatchable alone. Check the script against the series plan
+   line by line.
+6. **The gate: every frame sheet goes under the overlay before anyone sees the cut.** Lay the contact
+   sheet's frames under it (`check`), look at each one, and fix whatever sits in the red. A frame the
+   overlay was never laid on has not been checked (§The gates).
 
 ## Showing a real product
 
