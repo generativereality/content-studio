@@ -153,6 +153,17 @@ title, a 150-word body with one real screenshot, a closing question"*). The next
 both. A piece that flops teaches as much as one that works: note whether it was the hook, the topic or
 the angle (`references/copy.md` §ceilings).
 
+## Many like pieces: a content calendar
+
+When the brief is a feed's month or quarter (a content calendar, a queue of shorts, a series' schedule),
+read `references/calendar.md` and plan it top down: the **strategy** (goal, reader, series, places,
+cadence, each line with its evidence) is approved first, then the calendar's **shape**, then **each
+piece, script first**. The calendar lives in **one manifest**, and every board, grid and gallery is
+rendered from it in the run that changes a piece, never drawn once and kept. Each piece moves through
+idea → script → storyboard → cut → approved → scheduled → out → results, keeps its earlier versions with
+why each went back, and is reviewed **a posting week at a time, one answer per piece**. Keep one to two
+approved weeks in reserve before the first post and after it.
+
 ## Where work lives
 
 Keep the brief, the variations, every take, the review page, the spend log and the lessons together

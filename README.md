@@ -13,6 +13,7 @@ needs them:
 |---|---|
 | `brief.md` | the brief template, purpose (brand, audience, teaching, product, personal), reader awareness |
 | `review.md` | showing work so a person can choose: one best plus a few alternatives, phone-ready review pages |
+| `calendar.md` | a content calendar: strategy before schedule, one manifest every view is rendered from, a piece's stages from idea to results, review a posting week at a time with one answer per piece, a reserve of approved weeks |
 | `copy.md` | the one idea, studying outliers, hooks, scripts and story loops, copy rules, sharing, formats, the check, reading results |
 | `voice.md` | the person's own material first, answering a critique, the machine-prose tells and the sweep |
 | `channels.md` | Reddit, Show HN, Product Hunt, directories, blogs, newsletters, LinkedIn, X, Instagram, TikTok, YouTube; sizes |
